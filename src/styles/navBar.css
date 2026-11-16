@@ -1,0 +1,19 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    padding: 5px 10px;
+    align-items: center;
+    color: antiquewhite;
+}
+
+.linksContainer {
+    gap: 20px;
+    display: flex;
+}
+
+.linkText {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    color: antiquewhite;
+}
