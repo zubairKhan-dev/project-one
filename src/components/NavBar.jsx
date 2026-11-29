@@ -32,7 +32,7 @@ function NavBar() {
 
   return (
     <nav className="navbar">
-      <h1>To Do App</h1>
+      <h1 className="title">To Do App</h1>
       <ul>
         <>
           {isLogin && (

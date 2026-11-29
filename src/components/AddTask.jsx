@@ -18,7 +18,8 @@ export default function AddTask() {
     });
 
     const finalResult = await result.json();
-    if (finalResult.success) {
+    console.log(finalResult, 'finalResult')
+    if (finalResult.status) {
       navigate("/");
     } else {
       alert("Somethibng went wrong");
